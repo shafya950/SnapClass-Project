@@ -43,9 +43,9 @@ def style_base_layout():
                        visibility: hidden;
                    }
                    
-                   .block-container{
-                       padding-top:1.5rem !important;
-                   }
+                #    .block-container{
+                #        padding-top:1.5rem !important;
+                #    }
                    
                    h1 {
                        font-family: 'Climate Crisis',sans-serif !important;
@@ -56,7 +56,7 @@ def style_base_layout():
                    }
                    h2 {
                        font-family: 'Climate Crisis',sans-serif !important;
-                       font-size:3.5rem !important;
+                       font-size:2rem !important;
                        line-height:0.9 !important;
                        margin-bottom:0rem !important;
                    }
@@ -65,7 +65,7 @@ def style_base_layout():
                        font-family:'Outfit',sans-serif !important;
                    }
                    button{
-                       background:#5865F2 !important;
+                       background-color:#5865F2 !important;
                        border-radius:1.5rem !important;
                        color:white !important;
                        padding:10px 20px !important;
@@ -73,7 +73,7 @@ def style_base_layout():
                        transition: transform 0.25s ease-in-out !important;
                    }
                    button[kind="secondary"]{
-                       background:#EB459E !important;
+                       background-color:#EB459E !important;
                        border-radius:1.5rem !important;
                        color:white !important;
                        padding:10px 20px !important;
@@ -81,7 +81,7 @@ def style_base_layout():
                        transition: transform 0.25s ease-in-out !important;
                    }
                    button[kind="tertiary"]{
-                       background:black !important;
+                       background-color:black !important;
                        border-radius:1.5rem !important;
                        color:white !important;
                        padding:10px 20px !important;

@@ -1,3 +1,4 @@
+streamlit   #gives us all the things for website like button.It is a frontend library
 #Utilities
 pandas
 numpy
@@ -15,4 +16,7 @@ bcrypt    #helps in hashing
 segno   #creates url
 pillow   #helps in image formatting 
 
-streamlit   #gives us all the things for website like button.It is a frontend library
+
+
+librosa
+resemblyzer
